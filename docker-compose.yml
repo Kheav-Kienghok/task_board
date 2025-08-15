@@ -1,0 +1,8 @@
+services:
+  postgres:
+    build: .
+    container_name: postgres-cron
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_PASSWORD=postgres
